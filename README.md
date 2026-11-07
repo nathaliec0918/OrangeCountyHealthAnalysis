@@ -22,6 +22,6 @@ These findings contradicted our original hypothesis that being Asian would corre
    
 (Test R^2 = 0.6594)
 
-## Challenges we ran into
+## Challenges we ran into 
 
 We shifted our project focus multiple times from exploring health related indicators such as Airborne disease and Covid 19 Vaccination rate to determine the overall health in OC county, but concluded that they couldn't accurately predict the broader health analysis of the entire county. Another challenge we faced is the limited amount of available datasets on LA/OC related to our idea and containing related zip-codes data as it was our primary key.
